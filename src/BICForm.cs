@@ -52,7 +52,6 @@ namespace RD_AAOW
 			// Начальная настройка
 			InitializeComponent ();
 			AcceptButton = StartButton;
-			/*CancelButton = ExitButton;*/
 
 			// Язык интерфейса
 			LocalizeForm_Click (null, null);
@@ -258,7 +257,6 @@ namespace RD_AAOW
 			RDLocale.SetControlText (DoNothingToRotation, doNothingAlias);
 
 			// Прочее
-			/*RDLocale.SetControlText (OthersTab);*/
 			RDLocale.SetControlText (MPalettes);
 			RDLocale.SetDefaultControlText (MExit, RDLDefaultTexts.Button_Exit);
 			RDLocale.SetDefaultControlText (MLanguage, RDLDefaultTexts.Control_InterfaceLanguage);

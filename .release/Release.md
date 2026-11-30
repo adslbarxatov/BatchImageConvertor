@@ -1,17 +1,17 @@
+﻿⁑ 5.4.1 ⁑
+
 _en_us_
 
+- Updated the method of retrieving of the release version;
 - User videoguides have been added;
-- App interface has been rebuilt;
-- Added the regular window menu;
-- Fixed the abitily to add new profile without a name
+- App interface has been rebuilt
 
 ⁂
 
 _ru_ru_
 
+- Обновлён метод получения версии релиза;
 - Добавлены видеоруководства пользователя;
-- Перестроен интерфейс приложения;
-- Добавлено стандартное оконное меню;
-- Исправлена возможность добавления профилей без названия
+- Перестроен интерфейс приложения
 
 ⁂

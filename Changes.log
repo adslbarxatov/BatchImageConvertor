@@ -1,5 +1,8 @@
 Batch image convertor: changes log
 
+Version 5.4.1:
+• Updated the method of retrieving of the release version
+
 Version 5.4:
 • User videoguides have been added;
 • App interface has been rebuilt;
